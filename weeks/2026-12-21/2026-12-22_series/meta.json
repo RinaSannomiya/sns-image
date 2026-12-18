@@ -1,0 +1,33 @@
+{
+  "id": "pm-20261222-series",
+  "date": "2026-12-22",
+  "dow": "火",
+  "time": "12:00",
+  "type": "series",
+  "label": "世界の国を全部おぼえる（毎日5ヶ国：問題 → 答え）",
+  "sub": 20809,
+  "copy": 27745,
+  "files": [
+    "01-question.png",
+    "02-answer.png"
+  ],
+  "answers": [
+    "アラブ首長国連邦"
+  ],
+  "texts": {
+    "x": {
+      "main": "【世界の国を全部おぼえる】アジア編 32/45\n今日の1ヶ国。\n赤い線の国、名前を言えますか？\n\n答えは返信で👇\n\n#世界地理 #地理クイズ",
+      "reply": "正解はアラブ首長国連邦でした。\nアラビア半島の東\nペルシャ湾に面した7つの首長国\n\n毎日少しずつ。覚えたかどうか、ゲームで確かめてみてください👇\nhttps://piecemap.net/?utm_source=x&utm_medium=social&utm_campaign=daily-series"
+    },
+    "threads": {
+      "main": "【世界の国を全部おぼえる】アジア編 32/45\n今日の1ヶ国。\n赤い線の国、名前を言えますか？\n\n答えは返信で👇\n\n#世界地理",
+      "reply": "正解はアラブ首長国連邦でした。\nアラビア半島の東\nペルシャ湾に面した7つの首長国\n\n毎日少しずつ。覚えたかどうか、ゲームで確かめてみてください👇\nhttps://piecemap.net/?utm_source=threads&utm_medium=social&utm_campaign=daily-series"
+    }
+  },
+  "main_images": [
+    "01-question.png"
+  ],
+  "reply_images": [
+    "02-answer.png"
+  ]
+}
