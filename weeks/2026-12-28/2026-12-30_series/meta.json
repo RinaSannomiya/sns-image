@@ -1,0 +1,33 @@
+{
+  "id": "pm-20261230-series",
+  "date": "2026-12-30",
+  "dow": "水",
+  "time": "12:00",
+  "type": "series",
+  "label": "世界の国を全部おぼえる（毎日5ヶ国：問題 → 答え）",
+  "sub": 20817,
+  "copy": 27756,
+  "files": [
+    "01-question.png",
+    "02-answer.png"
+  ],
+  "answers": [
+    "ヨルダン"
+  ],
+  "texts": {
+    "x": {
+      "main": "【世界の国を全部おぼえる】アジア編 40/45\n毎日1ヶ国ずつ、世界の国の場所と形を覚えよう！\n\n赤くかこんだこの国、どこかな？\n答えは返信に書きます\n\n#世界地理 #地理クイズ",
+      "reply": "答えは「ヨルダン」！\nイスラエルの東\n死海に面する国\n\nぜんぶ覚えたか、地図パズルPieceMapでテストできるよ👇\nhttps://piecemap.net/?utm_source=x&utm_medium=social&utm_campaign=daily-series"
+    },
+    "threads": {
+      "main": "【世界の国を全部おぼえる】アジア編 40/45\n毎日1ヶ国ずつ、世界の国の場所と形を覚えよう！\n\n赤くかこんだこの国、どこかな？\n答えは返信に書きます\n\n#世界地理",
+      "reply": "答えは「ヨルダン」！\nイスラエルの東\n死海に面する国\n\nぜんぶ覚えたか、地図パズルPieceMapでテストできるよ👇\nhttps://piecemap.net/?utm_source=threads&utm_medium=social&utm_campaign=daily-series"
+    }
+  },
+  "main_images": [
+    "01-question.png"
+  ],
+  "reply_images": [
+    "02-answer.png"
+  ]
+}
